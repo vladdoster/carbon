@@ -494,6 +494,9 @@ msgstr "Zastosuj reguÃƒâ€¦Ã¢â‚¬Å¡y cenowe"
 msgid "Apply To"
 msgstr "Zastosuj do"
 
+msgid "Approaching 25 MB cap."
+msgstr ""
+
 msgid "Approval Date"
 msgstr "Data zatwierdzenia"
 
@@ -909,6 +912,9 @@ msgstr "Dolacz plik"
 
 msgid "Attachment"
 msgstr "ZaÃƒâ€¦Ã¢â‚¬Å¡Ãƒâ€žÃ¢â‚¬Â¦cznik"
+
+msgid "Attachments"
+msgstr ""
 
 msgid "Attribute"
 msgstr "Atrybut"
@@ -2097,6 +2103,12 @@ msgstr "Konta domyÃƒâ€¦Ã¢â‚¬Âºlne"
 msgid "Default Approver"
 msgstr "DomyÃƒâ€¦Ã¢â‚¬Âºlny ZatwierdzajÃƒâ€žÃ¢â‚¬Â¦cy"
 
+msgid "Default Attachments"
+msgstr ""
+
+msgid "Default Attachments on Purchase Orders"
+msgstr ""
+
 msgid "Default CC Recipients"
 msgstr "DomyÃƒâ€¦Ã¢â‚¬Âºlni odbiorcy DW"
 
@@ -2495,6 +2507,9 @@ msgstr "Pobierz CSV"
 
 msgid "Draft"
 msgstr "Wersja robocza"
+
+msgid "Drag & drop files, or click to browse"
+msgstr ""
 
 msgid "Drag and drop a Purchase Order PDF here, or click to select a file"
 msgstr "PrzeciÃƒâ€žÃ¢â‚¬Â¦gnij i upuÃƒâ€¦Ã¢â‚¬ÂºÃƒâ€žÃ¢â‚¬Â¡ plik PDF zamÃƒÆ’Ã‚Â³wienia zakupu tutaj lub kliknij, aby wybraÃƒâ€žÃ¢â‚¬Â¡ plik"
@@ -3031,6 +3046,9 @@ msgstr "KaÃƒâ€¦Ã‚Â¼dy warunek musi siÃƒâ€žÃ¢â€žÂ¢ zgadz
 msgid "Everything from Starter"
 msgstr "Wszystko z pakietu Starter"
 
+msgid "Exceeds 25 MB total — remove some attachments to send."
+msgstr ""
+
 msgid "Exchange Rate"
 msgstr "Kurs wymiany"
 
@@ -3373,6 +3391,10 @@ msgstr "Nie udaÃƒâ€¦Ã¢â‚¬Å¡o siÃƒâ€žÃ¢â€žÂ¢ zaktuali
 msgid "Failed to update thumbnail path"
 msgstr "Nie udaÃƒâ€¦Ã¢â‚¬Å¡o siÃƒâ€žÃ¢â€žÂ¢ zaktualizowaÃƒâ€žÃ¢â‚¬Â¡ Ãƒâ€¦Ã¢â‚¬ÂºcieÃƒâ€¦Ã‚Â¼ki miniatury"
 
+#. placeholder {0}: file.name
+msgid "Failed to upload {0}"
+msgstr ""
+
 msgid "Failed to upload CSV file."
 msgstr "Nie udaÃƒâ€¦Ã¢â‚¬Å¡o siÃƒâ€žÃ¢â€žÂ¢ przesÃƒâ€¦Ã¢â‚¬Å¡aÃƒâ€žÃ¢â‚¬Â¡ pliku CSV."
 
@@ -3460,6 +3482,15 @@ msgstr "Typ pliku nie jest obsÃƒâ€¦Ã¢â‚¬Å¡ugiwany. UÃƒâ€¦Ã�
 
 msgid "Files"
 msgstr "Pliki"
+
+msgid "Files attached here ride along on every purchase order email by default. Suppliers will receive them alongside the PO PDF."
+msgstr ""
+
+msgid "Files attached here ride along on every purchase order email sent to this supplier (in addition to company-wide defaults)."
+msgstr ""
+
+msgid "Files attached here ride along whenever this item appears on a purchase order email."
+msgstr ""
 
 msgid "Filter"
 msgstr "Filtr"
@@ -3808,6 +3839,9 @@ msgstr "WewnÃƒâ€žÃ¢â€žÂ¢trzne"
 
 msgid "Internal Notes"
 msgstr "Notatki wewnÃƒâ€žÃ¢â€žÂ¢trzne"
+
+msgid "Internal only"
+msgstr ""
 
 msgid "Invalid Invite"
 msgstr "NieprawidÃƒâ€¦Ã¢â‚¬Å¡owe zaproszenie"
@@ -4200,6 +4234,9 @@ msgstr "Lokalizacje"
 
 msgid "Lock"
 msgstr "Zablokuj"
+
+msgid "Locked"
+msgstr ""
 
 msgid "Log In"
 msgstr "Zaloguj siÃƒâ€žÃ¢â€žÂ¢"
@@ -4916,6 +4953,9 @@ msgstr "Nie znaleziono adresÃƒÆ’Ã‚Â³w"
 msgid "No archived logs yet. Logs older than {0} days will be automatically archived and available for download here."
 msgstr "Brak zarchiwizowanych dziennikÃƒÆ’Ã‚Â³w. Dzienniki starsze niÃƒâ€¦Ã‚Â¼ {0} dni bÃƒâ€žÃ¢â€žÂ¢dÃƒâ€žÃ¢â‚¬Â¦ automatycznie archiwizowane i dostÃƒâ€žÃ¢â€žÂ¢pne do pobrania tutaj."
 
+msgid "No attachments yet."
+msgstr ""
+
 msgid "No available filters"
 msgstr "Brak dostÃƒâ€žÃ¢â€žÂ¢pnych filtrÃƒÆ’Ã‚Â³w"
 
@@ -4957,6 +4997,9 @@ msgstr "Brak danych"
 
 msgid "No days off scheduled"
 msgstr "Brak zaplanowanych dni wolnych"
+
+msgid "No default attachments yet."
+msgstr ""
 
 msgid "No draft versions available"
 msgstr "Brak dostÃƒâ€žÃ¢â€žÂ¢pnych wersji roboczych"
@@ -5551,6 +5594,9 @@ msgstr "ZO"
 
 msgid "PO Number"
 msgstr "Numer PZ"
+
+msgid "PO PDF"
+msgstr ""
 
 msgid "Policy & Procedure"
 msgstr "Polityka i procedura"
@@ -7107,6 +7153,9 @@ msgstr "Kreator Transferu ZapasÃƒÆ’Ã‚Â³w"
 msgid "Stock Transfers"
 msgstr "Transfery ZapasÃƒÆ’Ã‚Â³w"
 
+msgid "Storage client not available"
+msgstr ""
+
 msgid "Storage Type"
 msgstr "Typ magazynu"
 
@@ -7748,6 +7797,9 @@ msgstr "Typ"
 msgid "Type a message..."
 msgstr "Wpisz wiadomoÃƒâ€¦Ã¢â‚¬ÂºÃƒâ€žÃ¢â‚¬Â¡..."
 
+msgid "Type an email and press Enter to add an external recipient"
+msgstr ""
+
 msgid "Type of Permission Update"
 msgstr "Typ aktualizacji uprawnieÃƒâ€¦Ã¢â‚¬Å¾"
 
@@ -7810,6 +7862,9 @@ msgstr "Nieograniczone wsparcie funkcjonalne"
 
 msgid "Unlink"
 msgstr "OdÃƒâ€¦Ã¢â‚¬Å¡Ãƒâ€žÃ¢â‚¬Â¦cz"
+
+msgid "Unlock"
+msgstr ""
 
 msgid "Unsupported source document type: {sourceDocument}"
 msgstr "NieobsÃƒâ€¦Ã¢â‚¬Å¡ugiwany typ dokumentu Ãƒâ€¦Ã‚ÂºrÃƒÆ’Ã‚Â³dÃƒâ€¦Ã¢â‚¬Å¡owego: {sourceDocument}"
@@ -7914,6 +7969,9 @@ msgstr "PrzesyÃƒâ€¦Ã¢â‚¬Å¡anie {0}"
 
 msgid "Uploading {fileName}"
 msgstr "Przesylanie {fileName}"
+
+msgid "Uploading…"
+msgstr ""
 
 msgid "Upon clicking Convert, parts will be created with the following internal part numbers:"
 msgstr "Po klikniÃƒâ€žÃ¢â€žÂ¢ciu przycisku Konwertuj, czÃƒâ€žÃ¢â€žÂ¢Ãƒâ€¦Ã¢â‚¬Âºci zostanÃƒâ€žÃ¢â‚¬Â¦ utworzone z nastÃƒâ€žÃ¢â€žÂ¢pujÃƒâ€žÃ¢â‚¬Â¦cymi numerami czÃƒâ€žÃ¢â€žÂ¢Ãƒâ€¦Ã¢â‚¬Âºci wewnÃƒâ€žÃ¢â€žÂ¢trznych:"

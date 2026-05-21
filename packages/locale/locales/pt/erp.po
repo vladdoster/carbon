@@ -494,6 +494,9 @@ msgstr "Aplicar regras de preÃƒÆ’Ã‚Â§os"
 msgid "Apply To"
 msgstr "Aplicar a"
 
+msgid "Approaching 25 MB cap."
+msgstr ""
+
 msgid "Approval Date"
 msgstr "Data de AprovaÃƒÆ’Ã‚Â§ÃƒÆ’Ã‚Â£o"
 
@@ -909,6 +912,9 @@ msgstr "Anexar Arquivo"
 
 msgid "Attachment"
 msgstr "Anexo"
+
+msgid "Attachments"
+msgstr ""
 
 msgid "Attribute"
 msgstr "Atributo"
@@ -2097,6 +2103,12 @@ msgstr "Contas PadrÃƒÆ’Ã‚Â£o"
 msgid "Default Approver"
 msgstr "Aprovador PadrÃƒÆ’Ã‚Â£o"
 
+msgid "Default Attachments"
+msgstr ""
+
+msgid "Default Attachments on Purchase Orders"
+msgstr ""
+
 msgid "Default CC Recipients"
 msgstr "DestinatÃƒÆ’Ã‚Â¡rios CC PadrÃƒÆ’Ã‚Â£o"
 
@@ -2495,6 +2507,9 @@ msgstr "Baixar CSV"
 
 msgid "Draft"
 msgstr "Rascunho"
+
+msgid "Drag & drop files, or click to browse"
+msgstr ""
 
 msgid "Drag and drop a Purchase Order PDF here, or click to select a file"
 msgstr "Arraste e solte um PDF de Ordem de Compra aqui, ou clique para selecionar um arquivo"
@@ -3031,6 +3046,9 @@ msgstr "Todas as condiÃƒÆ’Ã‚Â§ÃƒÆ’Ã‚Âµes devem corresponder"
 msgid "Everything from Starter"
 msgstr "Tudo do Starter"
 
+msgid "Exceeds 25 MB total — remove some attachments to send."
+msgstr ""
+
 msgid "Exchange Rate"
 msgstr "Taxa de CÃƒÆ’Ã‚Â¢mbio"
 
@@ -3373,6 +3391,10 @@ msgstr "Falha ao atualizar linha de cotaÃƒÆ’Ã‚Â§ÃƒÆ’Ã‚Â£o do
 msgid "Failed to update thumbnail path"
 msgstr "Falha ao atualizar caminho da miniatura"
 
+#. placeholder {0}: file.name
+msgid "Failed to upload {0}"
+msgstr ""
+
 msgid "Failed to upload CSV file."
 msgstr "Falha ao carregar arquivo CSV."
 
@@ -3460,6 +3482,15 @@ msgstr "Tipo de arquivo nÃƒÆ’Ã‚Â£o suportado. Use JPG, PNG, WebP ou GI
 
 msgid "Files"
 msgstr "Ficheiros"
+
+msgid "Files attached here ride along on every purchase order email by default. Suppliers will receive them alongside the PO PDF."
+msgstr ""
+
+msgid "Files attached here ride along on every purchase order email sent to this supplier (in addition to company-wide defaults)."
+msgstr ""
+
+msgid "Files attached here ride along whenever this item appears on a purchase order email."
+msgstr ""
 
 msgid "Filter"
 msgstr "Filtro"
@@ -3808,6 +3839,9 @@ msgstr "Interno"
 
 msgid "Internal Notes"
 msgstr "Notas Internas"
+
+msgid "Internal only"
+msgstr ""
 
 msgid "Invalid Invite"
 msgstr "Convite InvÃƒÆ’Ã‚Â¡lido"
@@ -4200,6 +4234,9 @@ msgstr "LocalizaÃƒÆ’Ã‚Â§ÃƒÆ’Ã‚Âµes"
 
 msgid "Lock"
 msgstr "Bloquear"
+
+msgid "Locked"
+msgstr ""
 
 msgid "Log In"
 msgstr "Entrar"
@@ -4916,6 +4953,9 @@ msgstr "Nenhum endereÃƒÆ’Ã‚Â§o encontrado"
 msgid "No archived logs yet. Logs older than {0} days will be automatically archived and available for download here."
 msgstr "Nenhum log arquivado ainda. Logs com mais de {0} dias serÃƒÆ’Ã‚Â£o automaticamente arquivados e disponÃƒÆ’Ã‚Â­veis para download aqui."
 
+msgid "No attachments yet."
+msgstr ""
+
 msgid "No available filters"
 msgstr "Nenhum filtro disponÃƒÆ’Ã‚Â­vel"
 
@@ -4957,6 +4997,9 @@ msgstr "Nenhum dado existe"
 
 msgid "No days off scheduled"
 msgstr "Nenhum dia de folga agendado"
+
+msgid "No default attachments yet."
+msgstr ""
 
 msgid "No draft versions available"
 msgstr "Nenhuma versÃƒÆ’Ã‚Â£o de rascunho disponÃƒÆ’Ã‚Â­vel"
@@ -5551,6 +5594,9 @@ msgstr "PO"
 
 msgid "PO Number"
 msgstr "NÃƒÆ’Ã‚Âºmero da PO"
+
+msgid "PO PDF"
+msgstr ""
 
 msgid "Policy & Procedure"
 msgstr "PolÃƒÆ’Ã‚Â­tica e Procedimento"
@@ -7107,6 +7153,9 @@ msgstr "Assistente de TransferÃƒÆ’Ã‚Âªncia de Estoque"
 msgid "Stock Transfers"
 msgstr "TransferÃƒÆ’Ã‚Âªncias de Estoque"
 
+msgid "Storage client not available"
+msgstr ""
+
 msgid "Storage Type"
 msgstr "Tipo de Armazenamento"
 
@@ -7748,6 +7797,9 @@ msgstr "Tipo"
 msgid "Type a message..."
 msgstr "Digite uma mensagem..."
 
+msgid "Type an email and press Enter to add an external recipient"
+msgstr ""
+
 msgid "Type of Permission Update"
 msgstr "Tipo de AtualizaÃƒÆ’Ã‚Â§ÃƒÆ’Ã‚Â£o de PermissÃƒÆ’Ã‚Â£o"
 
@@ -7810,6 +7862,9 @@ msgstr "Suporte Funcional Ilimitado"
 
 msgid "Unlink"
 msgstr "DesvinculaÃƒÆ’Ã‚Â§ÃƒÆ’Ã‚Â£o"
+
+msgid "Unlock"
+msgstr ""
 
 msgid "Unsupported source document type: {sourceDocument}"
 msgstr "Tipo de documento de origem nÃƒÆ’Ã‚Â£o suportado: {sourceDocument}"
@@ -7914,6 +7969,9 @@ msgstr "Enviando {0}"
 
 msgid "Uploading {fileName}"
 msgstr "Carregando {fileName}"
+
+msgid "Uploading…"
+msgstr ""
 
 msgid "Upon clicking Convert, parts will be created with the following internal part numbers:"
 msgstr "Ao clicar em Converter, as peÃƒÆ’Ã‚Â§as serÃƒÆ’Ã‚Â£o criadas com os seguintes nÃƒÆ’Ã‚Âºmeros de peÃƒÆ’Ã‚Â§a internos:"

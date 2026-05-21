@@ -494,6 +494,9 @@ msgstr "Apply pricing rules"
 msgid "Apply To"
 msgstr "Apply To"
 
+msgid "Approaching 25 MB cap."
+msgstr "Approaching 25 MB cap."
+
 msgid "Approval Date"
 msgstr "Approval Date"
 
@@ -909,6 +912,9 @@ msgstr "Attach File"
 
 msgid "Attachment"
 msgstr "Attachment"
+
+msgid "Attachments"
+msgstr "Attachments"
 
 msgid "Attribute"
 msgstr "Attribute"
@@ -2097,6 +2103,12 @@ msgstr "Default Accounts"
 msgid "Default Approver"
 msgstr "Default Approver"
 
+msgid "Default Attachments"
+msgstr "Default Attachments"
+
+msgid "Default Attachments on Purchase Orders"
+msgstr "Default Attachments on Purchase Orders"
+
 msgid "Default CC Recipients"
 msgstr "Default CC Recipients"
 
@@ -2495,6 +2507,9 @@ msgstr "Download CSV"
 
 msgid "Draft"
 msgstr "Draft"
+
+msgid "Drag & drop files, or click to browse"
+msgstr "Drag & drop files, or click to browse"
 
 msgid "Drag and drop a Purchase Order PDF here, or click to select a file"
 msgstr "Drag and drop a Purchase Order PDF here, or click to select a file"
@@ -3031,6 +3046,9 @@ msgstr "Every condition must match"
 msgid "Everything from Starter"
 msgstr "Everything from Starter"
 
+msgid "Exceeds 25 MB total — remove some attachments to send."
+msgstr "Exceeds 25 MB total — remove some attachments to send."
+
 msgid "Exchange Rate"
 msgstr "Exchange Rate"
 
@@ -3373,6 +3391,10 @@ msgstr "Failed to update supplier quote line"
 msgid "Failed to update thumbnail path"
 msgstr "Failed to update thumbnail path"
 
+#. placeholder {0}: file.name
+msgid "Failed to upload {0}"
+msgstr "Failed to upload {0}"
+
 msgid "Failed to upload CSV file."
 msgstr "Failed to upload CSV file."
 
@@ -3460,6 +3482,15 @@ msgstr "File type not supported. Please use JPG, PNG, WebP, or GIF."
 
 msgid "Files"
 msgstr "Files"
+
+msgid "Files attached here ride along on every purchase order email by default. Suppliers will receive them alongside the PO PDF."
+msgstr "Files attached here ride along on every purchase order email by default. Suppliers will receive them alongside the PO PDF."
+
+msgid "Files attached here ride along on every purchase order email sent to this supplier (in addition to company-wide defaults)."
+msgstr "Files attached here ride along on every purchase order email sent to this supplier (in addition to company-wide defaults)."
+
+msgid "Files attached here ride along whenever this item appears on a purchase order email."
+msgstr "Files attached here ride along whenever this item appears on a purchase order email."
 
 msgid "Filter"
 msgstr "Filter"
@@ -3808,6 +3839,9 @@ msgstr "Internal"
 
 msgid "Internal Notes"
 msgstr "Internal Notes"
+
+msgid "Internal only"
+msgstr "Internal only"
 
 msgid "Invalid Invite"
 msgstr "Invalid Invite"
@@ -4200,6 +4234,9 @@ msgstr "Locations"
 
 msgid "Lock"
 msgstr "Lock"
+
+msgid "Locked"
+msgstr "Locked"
 
 msgid "Log In"
 msgstr "Log In"
@@ -4916,6 +4953,9 @@ msgstr "No addresses found"
 msgid "No archived logs yet. Logs older than {0} days will be automatically archived and available for download here."
 msgstr "No archived logs yet. Logs older than {0} days will be automatically archived and available for download here."
 
+msgid "No attachments yet."
+msgstr "No attachments yet."
+
 msgid "No available filters"
 msgstr "No available filters"
 
@@ -4957,6 +4997,9 @@ msgstr "No data exists"
 
 msgid "No days off scheduled"
 msgstr "No days off scheduled"
+
+msgid "No default attachments yet."
+msgstr "No default attachments yet."
 
 msgid "No draft versions available"
 msgstr "No draft versions available"
@@ -5551,6 +5594,9 @@ msgstr "PO"
 
 msgid "PO Number"
 msgstr "PO Number"
+
+msgid "PO PDF"
+msgstr "PO PDF"
 
 msgid "Policy & Procedure"
 msgstr "Policy & Procedure"
@@ -7107,6 +7153,9 @@ msgstr "Stock Transfer Wizard"
 msgid "Stock Transfers"
 msgstr "Stock Transfers"
 
+msgid "Storage client not available"
+msgstr "Storage client not available"
+
 msgid "Storage Type"
 msgstr "Storage Type"
 
@@ -7748,6 +7797,9 @@ msgstr "Type"
 msgid "Type a message..."
 msgstr "Type a message..."
 
+msgid "Type an email and press Enter to add an external recipient"
+msgstr "Type an email and press Enter to add an external recipient"
+
 msgid "Type of Permission Update"
 msgstr "Type of Permission Update"
 
@@ -7810,6 +7862,9 @@ msgstr "Unlimited Functional Support"
 
 msgid "Unlink"
 msgstr "Unlink"
+
+msgid "Unlock"
+msgstr "Unlock"
 
 msgid "Unsupported source document type: {sourceDocument}"
 msgstr "Unsupported source document type: {sourceDocument}"
@@ -7914,6 +7969,9 @@ msgstr "Uploading {0}"
 
 msgid "Uploading {fileName}"
 msgstr "Uploading {fileName}"
+
+msgid "Uploading…"
+msgstr "Uploading…"
 
 msgid "Upon clicking Convert, parts will be created with the following internal part numbers:"
 msgstr "Upon clicking Convert, parts will be created with the following internal part numbers:"
