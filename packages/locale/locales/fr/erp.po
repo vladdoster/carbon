@@ -4109,6 +4109,9 @@ msgstr "Laisser les reÃƒÆ’Ã‚Â§us connexes intacts"
 msgid "Leave empty for exact match"
 msgstr "Laisser vide pour une correspondance exacte"
 
+msgid "Leave empty for no upper limit"
+msgstr ""
+
 msgid "Left item"
 msgstr "ÃƒÆ’Ã¢â‚¬Â°lÃƒÆ’Ã‚Â©ment de gauche"
 
@@ -4437,6 +4440,9 @@ msgstr "QuantitÃƒÆ’Ã‚Â© Max"
 
 msgid "Maximum"
 msgstr "Maximum"
+
+msgid "Maximum Amount"
+msgstr ""
 
 msgid "Maximum Inventory Quantity"
 msgstr "QuantitÃƒÆ’Ã‚Â© d'inventaire maximale"

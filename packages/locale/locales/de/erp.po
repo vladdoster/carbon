@@ -4109,6 +4109,9 @@ msgstr "Alle zugehÃƒÆ’Ã‚Â¶rigen Belege unverÃƒÆ’Ã‚Â¤ndert la
 msgid "Leave empty for exact match"
 msgstr "Leer lassen fÃƒÆ’Ã‚Â¼r exakte ÃƒÆ’Ã…â€œbereinstimmung"
 
+msgid "Leave empty for no upper limit"
+msgstr ""
+
 msgid "Left item"
 msgstr "Linkes Element"
 
@@ -4437,6 +4440,9 @@ msgstr "Max. Menge"
 
 msgid "Maximum"
 msgstr "Maximum"
+
+msgid "Maximum Amount"
+msgstr ""
 
 msgid "Maximum Inventory Quantity"
 msgstr "Maximale Bestandsmenge"
